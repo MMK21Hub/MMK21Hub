@@ -14,11 +14,11 @@ My alternate account [**@RandomSearch18**](https://github.com/RandomSearch18/) c
   <summary>Recent PRs, issues, comments</summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/MMK21Hub/slevel-blog/pull/1) in [MMK21Hub/slevel-blog](https://github.com/MMK21Hub/slevel-blog)
-2. 💪 Opened PR [#1](https://github.com/MMK21Hub/slevel-blog/pull/1) in [MMK21Hub/slevel-blog](https://github.com/MMK21Hub/slevel-blog)
-3. ❗ Opened issue [#532](https://github.com/3kh0/slick/issues/532) in [3kh0/slick](https://github.com/3kh0/slick)
-4. ℹ️ Labeled issue [#44](https://github.com/makeitallproject/Make-It-All-Project/issues/44) in [makeitallproject/Make-It-All-Project](https://github.com/makeitallproject/Make-It-All-Project)
-5. ❗ Opened issue [#44](https://github.com/makeitallproject/Make-It-All-Project/issues/44) in [makeitallproject/Make-It-All-Project](https://github.com/makeitallproject/Make-It-All-Project)
+1. ❗ Opened issue [#3](https://github.com/MMK21Hub/watchdoggy/issues/3) in [MMK21Hub/watchdoggy](https://github.com/MMK21Hub/watchdoggy)
+2. 🎉 Merged PR [#2](https://github.com/MMK21Hub/watchdoggy/pull/2) in [MMK21Hub/watchdoggy](https://github.com/MMK21Hub/watchdoggy)
+3. 💪 Opened PR [#2](https://github.com/MMK21Hub/watchdoggy/pull/2) in [MMK21Hub/watchdoggy](https://github.com/MMK21Hub/watchdoggy)
+4. 🎉 Merged PR [#1](https://github.com/MMK21Hub/watchdoggy/pull/1) in [MMK21Hub/watchdoggy](https://github.com/MMK21Hub/watchdoggy)
+5. 💪 Opened PR [#1](https://github.com/MMK21Hub/watchdoggy/pull/1) in [MMK21Hub/watchdoggy](https://github.com/MMK21Hub/watchdoggy)
 <!--END_SECTION:activity-->
 
 </details>
