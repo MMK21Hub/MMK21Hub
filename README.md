@@ -14,11 +14,11 @@ My alternate account [**@RandomSearch18**](https://github.com/RandomSearch18/) c
   <summary>Recent PRs, issues, comments</summary>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#3](https://github.com/MMK21Hub/watchdoggy/issues/3) in [MMK21Hub/watchdoggy](https://github.com/MMK21Hub/watchdoggy)
-2. 🎉 Merged PR [#2](https://github.com/MMK21Hub/watchdoggy/pull/2) in [MMK21Hub/watchdoggy](https://github.com/MMK21Hub/watchdoggy)
-3. 💪 Opened PR [#2](https://github.com/MMK21Hub/watchdoggy/pull/2) in [MMK21Hub/watchdoggy](https://github.com/MMK21Hub/watchdoggy)
-4. 🎉 Merged PR [#1](https://github.com/MMK21Hub/watchdoggy/pull/1) in [MMK21Hub/watchdoggy](https://github.com/MMK21Hub/watchdoggy)
-5. 💪 Opened PR [#1](https://github.com/MMK21Hub/watchdoggy/pull/1) in [MMK21Hub/watchdoggy](https://github.com/MMK21Hub/watchdoggy)
+1. 🗣 Commented on [#282](https://github.com/hackclub/nephthys/pull/282#issuecomment-7787124692) in [hackclub/nephthys](https://github.com/hackclub/nephthys)
+2. ❌ Closed PR [#282](https://github.com/hackclub/nephthys/pull/282) in [hackclub/nephthys](https://github.com/hackclub/nephthys)
+3. ❗ Opened issue [#3](https://github.com/MMK21Hub/watchdoggy/issues/3) in [MMK21Hub/watchdoggy](https://github.com/MMK21Hub/watchdoggy)
+4. 🎉 Merged PR [#2](https://github.com/MMK21Hub/watchdoggy/pull/2) in [MMK21Hub/watchdoggy](https://github.com/MMK21Hub/watchdoggy)
+5. 💪 Opened PR [#2](https://github.com/MMK21Hub/watchdoggy/pull/2) in [MMK21Hub/watchdoggy](https://github.com/MMK21Hub/watchdoggy)
 <!--END_SECTION:activity-->
 
 </details>
